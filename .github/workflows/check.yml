@@ -1,0 +1,24 @@
+# Looks at the mods of a pull request. It has no rights here, and runs the checks of the main branch, not those of the pull request.
+name: Check
+on:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: "${{ github.event.pull_request.base.sha }}", persist-credentials: false}
+      - uses: actions/checkout@v4
+        with: {path: proposed, fetch-depth: 0, persist-credentials: false}
+      - name: Check the new and changed entries
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          git -C proposed diff --name-only --diff-filter=ACMR -z "$BASE" HEAD -- mods > changed
+          rm -rf mods && cp -r --no-dereference proposed/mods mods
+          find mods -type l | grep . && exit 1
+          xargs -0 -r python3 tools/check.py --download < changed
+          python3 tools/build.py

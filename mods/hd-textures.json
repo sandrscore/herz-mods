@@ -1,0 +1,21 @@
+{
+  "id": "hd-textures",
+  "name": "HD textures",
+  "version": "1.1.0",
+  "author": "sandrscore",
+  "description": "All pictures of the game in up to four times their size. F10 switches them on and off.",
+  "page": "https://github.com/sandrscore/herz-mods/releases/tag/hd-textures-1.1.0",
+  "format": 2,
+  "size": 2453744781,
+  "sha256": "7d41820776d25cabfb51d40a03dc7a68115ce5f1d05ad7e164cf74ccb8900e54",
+  "files": [
+    {
+      "url": "https://github.com/sandrscore/herz-mods/releases/download/hd-textures-1.1.0/hd-textures-1.1.0.zip.1",
+      "size": 2097152000
+    },
+    {
+      "url": "https://github.com/sandrscore/herz-mods/releases/download/hd-textures-1.1.0/hd-textures-1.1.0.zip.2",
+      "size": 356592781
+    }
+  ]
+}

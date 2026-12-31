@@ -1,0 +1,17 @@
+{
+  "id": "translation-en",
+  "name": "English translation",
+  "version": "1.1.0",
+  "author": "sandrscore",
+  "description": "The story, battles, menus and pictures in English. The voices stay Japanese.",
+  "page": "https://github.com/sandrscore/herz-mods/releases/tag/translation-en-1.1.0",
+  "format": 2,
+  "size": 13602908,
+  "sha256": "208feadef7d8f3d1277b3f91d91e061989c17e18097284ed00fc332a02c49a13",
+  "files": [
+    {
+      "url": "https://github.com/sandrscore/herz-mods/releases/download/translation-en-1.1.0/translation-en-1.1.0.zip",
+      "size": 13602908
+    }
+  ]
+}
